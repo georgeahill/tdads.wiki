@@ -1,3 +1,5 @@
 Welcome to the tdads wiki!
 
-[Proposed Models](Proposed%20Models)
+# Table of Contents
+
+1. [Proposed Models](Proposed%20Models)
