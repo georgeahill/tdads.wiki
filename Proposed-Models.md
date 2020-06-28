@@ -8,4 +8,4 @@ Feature Detection - David
 
 Convolutional & DBSCAN - George
 
-Recurrent - Koti
+Recurrent / K-Nearest Neighbours - Koti
