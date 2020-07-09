@@ -2,10 +2,10 @@ Feed-Forward NN - Lauren
 
 Naive Bayes/SVM - Oliver?
 
-Linear/Logit Regression - Rory
+Linear/Logistic Regression - Rory
 
 Feature Detection - David
 
-Convolutional & DBSCAN - George
+Convolutional NN & DBSCAN - George
 
-Recurrent & K-Nearest Neighbours - Koti
+Recurrent NN & K-Nearest Neighbours & Boosted Stumps - Koti
