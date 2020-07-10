@@ -2,7 +2,7 @@ Feed-Forward NN - Lauren
 
 Naive Bayes/SVM - Oliver?
 
-Linear/Logistic Regression - Rory
+Linear/Logit Regression - Rory
 
 Feature Detection - David
 
