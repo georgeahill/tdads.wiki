@@ -1,11 +1,11 @@
-Feed-Forward NN - Lauren
+Feed-Forward NN (ML) - Lauren
 
-Naive Bayes/SVM - Oliver?
+Naive Bayes (non-ML) / SVM (non-ML) - Oliver?
 
-Linear/Logit Regression - Rory
+Linear/Logit Regression (non-ML) - Rory
 
-Feature Detection - David
+Feature Detection (non-ML) - David
 
-Convolutional NN & DBSCAN - George
+Convolutional NN (ML) & DBSCAN (non-ML) - George
 
-Recurrent NN & K-Nearest Neighbours & Boosted Stumps - Koti
+Recurrent NN (ML) & K-Nearest Neighbours (non-ML) & Boosted Stumps - Koti
